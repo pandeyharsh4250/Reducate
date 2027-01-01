@@ -1,0 +1,26 @@
+id,type,question,expected
+1,easy,What is the total number of credits proposed for the programme?,163
+2,easy,How many marks percentage must a student obtain in internal assessment and end semester exams to pass?,40
+3,easy,What is the weightage of the End Semester Exam for theory courses?,60
+4,easy,How many credits are given to Humanities and Social Science courses?,15
+5,easy,How many credits are given to Basic Science courses?,23
+6,easy,How many credits are given to Engineering Science courses?,22
+7,easy,How many credits are given to Professional Elective courses?,18
+8,easy,How long is the mandatory induction program?,week
+9,easy,What is the course code of Machine Learning?,208
+10,easy,What is the course code of Operating Systems?,304
+11,hard,What is the weightage of internal assessment for practical courses?,60
+12,hard,What is the total number of credits in Semester II?,23.5
+13,hard,What is the total number of credits in Semester V?,22
+14,hard,How many credits does Project - II carry?,7
+15,hard,How many credits is 1 hour of practical per week?,0.5
+16,hard,Name the three audit courses.,sports|environment|constitution
+17,hard,"In Semester VII, Professional Elective III must be at least one out of which subjects?",vision|speech
+18,hard,"How many hours are given to SIP Module 1, Universal Human Values I?",22
+19,hard,Which grade is assigned for 65 marks?,bc
+20,hard,How many credits does Summer Internship - I carry?,1.5
+21,absent,What is the hostel fee?,
+22,absent,What is the average placement salary of graduates?,
+23,absent,What is the annual tuition fee of the programme?,
+24,absent,What is the last date to apply for admission?,
+25,absent,What stipend is paid during the summer internship?,

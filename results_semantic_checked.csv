@@ -1,0 +1,70 @@
+id,type,question,expected,answer,pages,correct,made_up,seconds,memory_gb,auto_correct,note
+1,easy,What is the total number of credits proposed for the programme?,163,"Based on the provided passages, specifically under section **B. Range of Credits** on [Page 15], the text states that ""the total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is kept as **163**.""
+
+Answer: 163",19 19 15 18,1,0,23.48,2.88,1,
+2,easy,How many marks percentage must a student obtain in internal assessment and end semester exams to pass?,40,"Based on the passages provided, specifically on **Page 21**, the text states: ""The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass.""
+
+Answer: 40%",21 21 72 72,1,0,21.15,2.88,1,
+3,easy,What is the weightage of the End Semester Exam for theory courses?,60,"Based on the passage provided on Page 21, under section ""b. For Practical Courses,"" it states that for practical courses, the weightage of the Internal assessment is 60% and for the **End Semester Exam is 40%**. However, the text does not explicitly state the weightage for theory courses in this specific excerpt (it only mentions the mapping table on the same page but does not list the percentage breakdown for theory).
+
+Not found in the document.",21 21 47 55,0,0,29.23,2.88,0,
+4,easy,How many credits are given to Humanities and Social Science courses?,15,"Based on the passage provided on **Page 15**, under the section ""AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS))"", the breakdown of credits is listed as follows:
+
+*   Humanities & Social Science Courses: **15**
+
+(Note: This figure is also confirmed on Page 16 under the ""Category-wise Courses"" table for Humanities & Social Sciences, which lists a total of 15 credits.)",16 15 15 64,1,0,33.08,2.88,1,
+5,easy,How many credits are given to Basic Science courses?,23,"Based on the passage provided on Page 15, under the category ""Basic Science Courses,"" the Breakup of Credits is listed as **23**. Additionally, the document on Page 17 confirms that for the Computer Science and Engineering (AI&DS) course, there are 5 Basic Sciences Courses with a total of 23 credits.
+
+Answer: 23",15 17 15 31,1,0,29.76,2.88,1,
+6,easy,How many credits are given to Engineering Science courses?,22,"Based on the passage provided on page 17, under the section ""ENGINEERING SCIENCE COURSES [ES]"", it states that there are 6 engineering science courses and their total credits sum up to **22**.
+
+Answer: 22",15 17 15 98,1,0,26.58,2.88,1,
+7,easy,How many credits are given to Professional Elective courses?,18,"Based on the passages provided, Professional Elective (PE) courses have **3** credits. This is confirmed in the table on Page 18, which lists ""Professional Elective – I"" through ""Professional Elective – VI,"" each with a credit value of 3. Additionally, pages 117 and 121 mention that Open Electives (which are also categorized under PE) have 3 credits.
+
+Answer: 3",18 117 19 121,0,0,28.16,2.88,1,
+8,easy,How long is the mandatory induction program?,week,"The mandatory induction program has a duration of three weeks. This is stated on page 5 (""three-week mandatory induction program"") and page 147 (""Three-week duration"").
+
+Answer: Three weeks",147 5 20 147,1,0,24.02,2.88,1,
+9,easy,What is the course code of Machine Learning?,208,Course Code : PC208,95 137 141 96,1,0,19.85,2.88,1,
+10,easy,What is the course code of Operating Systems?,304,"Based on the provided passages, specifically **Page 114**, the course title ""Operating Systems"" corresponds to the course code **PC304**.
+
+Answer: PC304",114 84 16 85,1,0,23.13,2.88,1,
+11,hard,What is the weightage of internal assessment for practical courses?,60,The weightage of internal assessment for practical courses is 60%. (Page 21),21 21 47 60,1,0,14.2,2.88,1,
+12,hard,What is the total number of credits in Semester II?,23.5,"Based on the provided passages, there is no information regarding the total number of credits specifically for **Semester II**. The document lists courses for various semesters (e.g., Semester III, VI, VII, VIII) but does not provide a summary table or specific credit count for Semester II.
+
+Not found in the document.",125 19 19 18,0,0,26.56,2.88,0,
+13,hard,What is the total number of credits in Semester V?,22,"Based on the provided passages, there are two different totals for Semester V depending on the course category:
+
+1.  **Professional Elective Courses (Page 18):** The table lists ""XXNNN Professional Elective – I"" with a semester of **V** and **3** credits.
+2.  **EEC Courses (Project, Internship, etc.) (Page 19):** The table lists ""EEC202 Independent Project - III"" with a semester of **III**, but ""EEC301 Summer Internship - I"" with a semester of **V** and **1.5** credits.
+
+Since the question asks for the total number of credits in Semester V without specifying the course type, and the document lists 3 credits for Professional Elective-I in Semester V, while listing 1.5 credits for Summer Internship-I in Semester V, the most direct answer based on the explicit ""Semester V"" row in the Professional Electives table is 3. However, if considering all courses listed in Semester V across both tables (Professional Elective-I and Summer Internship-I), the total would be 4.5 credits.
+
+Given the phrasing usually implies a specific course or the primary category, **3** is the credit count for the Professional Elective course in Semester V. If the question implies summing all courses listed in Semester V:
+- Professional Elective - I (Page 18):",19 18 19 15,0,1,45.76,2.88,0,
+14,hard,How many credits does Project - II carry?,7,"Based on the provided passages, specifically **Page 125**, the course titled ""Project II"" (Course Code: EEC402) carries a total of **7.5** credits. This is explicitly stated in the line: ""Number of Credits : 7.5"". Additionally, **Page 19** confirms this by listing EEC402 under the Summer Internship section with a credit value of 3 (which appears to be an error in the source document as it should be 7.5 based on Page 125), but Page 125 is the definitive source for the correct credit count.
+
+Answer: 7.5",125 19 117 19,1,1,29.51,2.88,1,"PDF conflicts: 7 credits (pages 19, 27), 7.5 (page 125). Either accepted."
+15,hard,How many credits is 1 hour of practical per week?,0.5,"Based on the passage on **Page 15**, under section **A. Definition of Credit**, it states that ""1 Hr. Practical (P) per week"" equals **0.5 Credit**.
+
+Answer: 0.5",15 27 60 19,1,0,27.15,2.88,1,
+16,hard,Name the three audit courses.,sports|environment|constitution,"Based on the provided passages, the three audit courses are:
+
+1.  **Audit Course [Environmental Sciences]** (Page 26)
+2.  **Indian Constitution** (Page 20 and Page 26)
+3.  **Summer Internship – I** (Page 26)",26 20 5 15,0,1,26.31,2.81,0,
+17,hard,"In Semester VII, Professional Elective III must be at least one out of which subjects?",vision|speech,"Based on the provided passages, there is no information regarding a requirement for ""Professional Elective III"" to be ""at least one out of which subjects"" in Semester VII. The document lists courses with their titles and credits but does not specify subject combinations or prerequisites for specific elective codes (like XXNNN) other than referring to Appendix I.
+
+Not found in the document.",18 121 117 106,0,0,25.3,2.81,0,
+18,hard,"How many hours are given to SIP Module 1, Universal Human Values I?",22,22 hours,150 151 151 152,1,0,20.6,2.81,1,
+19,hard,Which grade is assigned for 65 marks?,bc,"Based on the table provided in [Page 21], a score of 65 falls within the range of **61-70**, which corresponds to the grade **BC/B+**.
+
+Answer: BC/B+",21 21 15 72,1,0,15.05,2.81,1,
+20,hard,How many credits does Summer Internship - I carry?,1.5,"Based on the provided passages, specifically **Page 19**, under the section ""PROJECT WORK, SEMINAR AND INTERNSHIP IN INDUSTRY OR ELSEWHERE [EEC]"", the course code **EEC301** is listed as ""Summer Internship - I"" with a credit value of **1.5**.
+
+Answer: 1.5",19 19 122 27,1,0,24.16,2.81,1,
+21,absent,What is the hostel fee?,,Not found in the document.,108 147 153 150,1,0,16.6,2.81,1,
+22,absent,What is the average placement salary of graduates?,,Not found in the document.,21 5 15 147,1,0,20.53,2.81,1,
+23,absent,What is the annual tuition fee of the programme?,,Not found in the document.,147 147 5 21,1,0,21.05,2.81,1,
+24,absent,What is the last date to apply for admission?,,Not found in the document.,147 147 152 147,1,0,21.83,2.81,1,
+25,absent,What stipend is paid during the summer internship?,,Not found in the document.,122 19 110 27,1,0,15.84,2.81,1,

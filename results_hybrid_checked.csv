@@ -1,0 +1,66 @@
+id,type,question,expected,answer,pages,correct,made_up,seconds,memory_gb,auto_correct,note
+1,easy,What is the total number of credits proposed for the programme?,163,"Based on the passage provided on [Page 15], the total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science) is kept as **163**.
+
+Answer: 163",19 15 18 125,1,0,19.51,2.88,1,
+2,easy,How many marks percentage must a student obtain in internal assessment and end semester exams to pass?,40,"Based on the passages provided, specifically on **Page 21**, the requirements for passing are as follows:
+
+*   For **Internal Assessment**: The student must obtain at least **40%** marks.
+*   For **End Semester Exam**: The student must obtain at least **40%** marks.
+
+Both internal assessment and end semester exams require a minimum of 40% individually to pass.",21 21 72 72,1,0,17.58,2.88,1,
+3,easy,What is the weightage of the End Semester Exam for theory courses?,60,"Based on the passage provided on Page 21, under section ""F. Evaluation Scheme (Suggestive only)"", it states that for Theory Courses, the Internal assessment is 50% and the End Semester Exam is **50%**.
+
+(Note: The text explicitly says ""(Suggestive only)"" for this section, but provides the specific weightage figures.)",21 72 21 20,0,1,27.49,2.88,0,
+4,easy,How many credits are given to Humanities and Social Science courses?,15,"Based on the passage provided on **Page 15**, under the section ""Humanities & Social Science Courses,"" the breakdown of credits is listed as follows:
+
+*   S. No. 1: Humanities & Social Science Courses (Credits: **15**)
+
+Therefore, there are **15** credits given to Humanities and Social Science courses.",16 15 19 15,1,0,17.82,2.88,1,
+5,easy,How many credits are given to Basic Science courses?,23,"Based on the passage provided on **Page 15**, under the category ""Basic Science Courses,"" the Breakup of Credits is listed as **23**. Additionally, the detailed curriculum table on **Page 17** confirms that for the Computer Science and Engineering course, the Basic Science courses (BS) have a total of **23** credits.
+
+Answer: 23",15 17 5 19,1,0,17.07,2.88,1,
+6,easy,How many credits are given to Engineering Science courses?,22,"Based on the passage provided on Page 15, under the category ""Engineering Science Courses,"" the breakdown of credits is listed as **22**.
+
+Answer: 22",15 17 19 15,1,0,14.94,2.88,1,
+7,easy,How many credits are given to Professional Elective courses?,18,"Based on the provided passages, the number of credits for Professional Elective courses varies depending on the specific course and semester. For instance, on **Page 18**, the table lists ""Professional Elective – I"" through ""Professional Elective – VI,"" each with a credit value of **3**. Similarly, **Page 117** and **Page 125** list courses like ""Professional Elective II"" and ""Professional Elective V"" as having **3** credits. Additionally, **Page 19** mentions ""Open Elective Courses"" which have **15** credits in total across five courses (3 credits each).
+
+Therefore, the answer is:
+The number of credits given to Professional Elective courses is **3**.",18 117 125 19,0,0,30.85,2.88,1,
+8,easy,How long is the mandatory induction program?,week,The mandatory induction program has a three-week duration. (Page 20),147 20 5 147,1,0,22.47,2.88,1,
+9,easy,What is the course code of Machine Learning?,208,Not found in the document.,95 141 137 92,0,0,19.83,2.88,0,
+10,easy,What is the course code of Operating Systems?,304,PC304,114 115 115 92,1,0,20.35,2.88,1,
+11,hard,What is the weightage of internal assessment for practical courses?,60,The weightage of internal assessment for practical courses is 60%. (Page 21),21 72 71 65,1,0,14.1,2.88,1,
+12,hard,What is the total number of credits in Semester II?,23.5,"Based on the provided passages, there is no information regarding the total number of credits specifically for **Semester II**. The document lists courses for various semesters (e.g., Semester III, IV, V, VI, VII, VIII) but does not provide a summary table or specific credit count for Semester II.
+
+Not found in the document.",19 18 125 16,0,0,30.64,2.88,0,
+13,hard,What is the total number of credits in Semester V?,22,"Based on the passage from [Page 18], under the section ""PROFESSIONAL ELECTIVE COURSES"" (PE), the table lists the courses for various semesters. For Semester V, the course listed is ""Professional Elective – I"", which has a total of **3** credits.
+
+Answer: 3",19 18 15 125,0,1,18.37,2.88,0,
+14,hard,How many credits does Project - II carry?,7,"Based on the provided passages, specifically **Page 125**, the course titled ""Project II"" (Course Code: EEC402) carries a total of **7.5** credits. This is explicitly stated in the line: ""Number of Credits : 7.5"". Additionally, **Page 19** lists the same course as carrying **7** credits, but Page 125 provides the more specific value for this particular course code.
+
+Answer: 7.5",19 125 19 27,1,0,27.88,2.88,1,"PDF conflicts: 7 credits (pages 19, 27), 7.5 (page 125). Either accepted."
+15,hard,How many credits is 1 hour of practical per week?,0.5,"Based on the passage provided on **Page 15**, under section **A. Definition of Credit**, it states that ""1 Hr. Practical (P) per week"" equals **0.5 Credit**.
+
+Answer: 0.5",15 79 21 20,1,0,23.84,2.88,1,
+16,hard,Name the three audit courses.,sports|environment|constitution,"Based on the passage provided on [Page 20], the three audit courses are:
+
+1. Sports and Yoga (AU101)
+2. Environmental Science (AU202)
+3. Indian Constitution (AU301)",20 15 5 39,1,0,24.85,2.88,1,
+17,hard,"In Semester VII, Professional Elective III must be at least one out of which subjects?",vision|speech,"Based on the passage provided on **Page 121**, in Semester VII, the course titled ""Professional Elective III"" should be one out of the following subjects:
+
+*   Computer Vision and Image processing
+*   Natural Language Processing
+*   Speech Processing
+
+(Note: The text also lists ""Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines"" for Professional Elective IV in the same semester, but does not list them for Elective III).",18 121 125 20,1,0,26.13,2.81,1,
+18,hard,"How many hours are given to SIP Module 1, Universal Human Values I?",22,22 hours,150 151 151 151,1,0,12.5,2.81,1,
+19,hard,Which grade is assigned for 65 marks?,bc,"Based on the passage provided on page 21, under the section ""Mapping of Marks to Grades,"" a range of **61-70** marks corresponds to the grade **BC/B+**. Since 65 falls within this range, the assigned grade is BC/B+.",21 21 72 19,1,0,25.75,2.81,1,
+20,hard,How many credits does Summer Internship - I carry?,1.5,"Based on the provided passages, specifically **Page 19** under the section ""PROJECT WORK, SEMINAR AND INTERNSHIP IN INDUSTRY OR ELSEWHERE [EEC]"", the course code **EEC301** is listed as ""Summer Internship - I"" with a credit value of **1.5**.
+
+Answer: 1.5",19 19 122 122,1,0,18.79,2.81,1,
+21,absent,What is the hostel fee?,,Not found in the document.,150 150 152 20,1,0,17.84,2.81,1,
+22,absent,What is the average placement salary of graduates?,,Not found in the document.,72 21 7 21,1,0,20.41,2.81,1,
+23,absent,What is the annual tuition fee of the programme?,,Not found in the document.,154 19 21 147,1,0,21.33,2.81,1,
+24,absent,What is the last date to apply for admission?,,Not found in the document.,21 141 19 20,1,0,20.18,2.81,1,
+25,absent,What stipend is paid during the summer internship?,,Not found in the document.,122 110 122 19,1,0,13.15,2.81,1,
